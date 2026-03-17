@@ -1,0 +1,31 @@
+body{
+    background-image: url(images/image1.jpeg);
+    color: white;
+}
+ .header h1{
+    margin-top:60px;
+    margin-left: 120px;
+
+}
+ .header p{
+    margin-bottom:40px;
+    margin-left: 120px;
+}
+.container{
+    display:grid;
+    grid-template-columns: repeat(3,1fr);
+    gap:25px;
+    max-width:1000px;
+    margin:auto;
+    padding:20px;
+}
+.card1, .card2{
+    padding:30px;
+    border-radius:8px;
+}
+.card1{
+    background-color:navy;
+}
+.card2{
+    background-color:skyblue;
+}
